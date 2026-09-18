@@ -1,0 +1,239 @@
+/* ==================== BOTÓN FLOTANTE ¿ERES NUEVO? ==================== */
+.float-eres-nuevo {
+    position: fixed;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    z-index: 99990;
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+}
+
+/* Fix height and scrolling */
+.float-eres-nuevo-panel {
+    width: 0;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: -8px 0 40px rgba(15, 23, 42, 0.12);
+    transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    max-height: 98vh; /* Fix overflow top */
+    border-radius: 12px 0 0 12px;
+}
+
+.float-eres-nuevo-panel[aria-hidden="false"] {
+    width: min(440px, 92vw);
+}
+
+.float-eres-nuevo-panel-inner {
+    position: relative;
+    width: min(440px, 92vw);
+    max-height: 98vh;
+    padding: 20px 24px 20px 20px;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+/* Mobile styles: make sure the button stays visible and clickable */
+@media (max-width: 768px) {
+    .float-eres-nuevo {
+        top: auto;
+        bottom: auto;
+        right: auto;
+        left: auto;
+        transform: none;
+        position: static;
+        pointer-events: none; /* Make wrapper ignore clicks so underlying content is clickable */
+    }
+
+    .float-eres-nuevo-panel {
+        position: fixed;
+        inset: 0;
+        width: 0;
+        height: 0;
+        overflow: hidden;
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.3s ease;
+        z-index: 99990;
+        background: #ffffff;
+        max-height: 100vh;
+        border-radius: 0;
+    }
+
+    .float-eres-nuevo-panel[aria-hidden="false"] {
+        width: 100%;
+        height: 100%;
+        opacity: 1;
+        pointer-events: all;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .float-eres-nuevo-panel-inner {
+        width: 100%;
+        height: 100%;
+        max-height: none;
+        padding: 40px 20px 20px 20px;
+    }
+
+    .float-eres-nuevo-btn {
+        position: fixed;
+        bottom: 40%;
+        right: 0;
+        z-index: 99991;
+        pointer-events: all; /* Make button clickable */
+        width: 44px;
+        padding: 14px 6px;
+        font-size: 0.75rem;
+        border-radius: 12px 0 0 12px;
+    }
+}
+
+.float-eres-nuevo-btn {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 44px;
+    padding: 18px 8px;
+    background: #CD6254;
+    color: #ffffff;
+    border: none;
+    border-radius: 12px 0 0 12px;
+    cursor: pointer;
+    font-family: var(--font-main, 'Inter', sans-serif);
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1.2;
+    text-align: center;
+    box-shadow: -4px 0 20px rgba(0, 0, 0, 0.15);
+    transition: background 0.2s;
+    pointer-events: all; /* Important for mobile */
+}
+
+.float-eres-nuevo-btn:hover {
+    background: #b85447;
+}
+
+.float-eres-nuevo-text {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    white-space: nowrap;
+}
+
+.float-eres-nuevo-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+}
+
+.float-eres-nuevo-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    background: none;
+    border: none;
+    color: #94a3b8; /* gray-400 */
+    cursor: pointer;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: all 0.2s;
+}
+
+.float-eres-nuevo-close:hover {
+    background: #f1f5f9; /* gray-100 */
+    color: #1e293b; /* gray-800 */
+}
+
+.float-eres-nuevo-title {
+    font-family: var(--font-heading, 'Inter', sans-serif);
+    color: #0f172a; /* deep-navy */
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin: 0 0 6px 0;
+    line-height: 1.2;
+}
+
+.float-eres-nuevo-instruction {
+    font-size: 0.85rem;
+    color: #64748b; /* gray-500 */
+    margin: 0 0 12px 0;
+    line-height: 1.4;
+}
+
+.float-eres-nuevo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.float-eres-nuevo-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.float-eres-nuevo-field label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #334155; /* gray-700 */
+}
+
+.float-eres-nuevo-field input,
+.float-eres-nuevo-field textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #e2e8f0; /* gray-200 */
+    border-radius: 8px;
+    font-family: var(--font-main, 'Inter', sans-serif);
+    font-size: 0.95rem;
+    color: #1e293b; /* gray-800 */
+    background: #ffffff;
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+}
+
+.float-eres-nuevo-field input:focus,
+.float-eres-nuevo-field textarea:focus {
+    outline: none;
+    border-color: #2563eb; /* electric-blue */
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.float-eres-nuevo-submit {
+    margin-top: 8px;
+    background: #0f172a; /* deep-navy */
+    color: #ffffff;
+    padding: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.float-eres-nuevo-submit:hover {
+    background: #1e293b; /* navy-mid */
+}
+
+.float-eres-nuevo-form .form-privacy-note {
+    font-size: 0.75rem;
+    color: #94a3b8; /* gray-400 */
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 4px;
+}
