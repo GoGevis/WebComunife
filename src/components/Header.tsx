@@ -12,7 +12,7 @@ export default function Header() {
       <header className="header">
           <div className="container header-inner">
               <Link href="/" className="logo">
-                  <img src="/image/Logo.png" alt="Comunife y Sabiduría" className="logo-img" />
+                  <img src="/image/LogoCCFS.jpeg" alt="Comunife y Sabiduría" className="logo-img" />
                   Comunife<span> y Sabiduría</span>
               </Link>
 
@@ -147,7 +147,7 @@ export default function Header() {
                   X
               </button>
               <div className="mobile-menu-header">
-                  <img src="/image/Logo.png" alt="Comunife Logo" className="mobile-logo-img" />
+                  <img src="/image/LogoCCFS.jpeg" alt="Comunife Logo" className="mobile-logo-img" />
                   <h2>Comunife</h2>
               </div>
               <nav className="mobile-nav">

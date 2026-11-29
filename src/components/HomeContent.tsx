@@ -355,7 +355,7 @@ export default function HomeContent() {
                   <div className="planifica-info-card revelar">
                       <h3><Mail size={20} className="inline mr-2" /> Contáctanos</h3>
                       <p>(57) 3178954011</p>
-                      <p><a href="mailto:hola.comunifeysabiduria@gmail.com">hola.comunifeysabiduria@gmail.com</a></p>
+                      <p><a href="mailto:iglesiacomunidadcristianafs@gmail.com">iglesiacomunidadcristianafs@gmail.com</a></p>
                   </div>
               </div>
           </div>

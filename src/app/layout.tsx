@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     siteName: "Comunife y Sabiduría",
     images: [
       {
-        url: "https://comunifeysabiduria.com/image/Logo.png",
+        url: "https://comunifeysabiduria.com/image/LogoCCFS.jpeg",
         width: 800,
         height: 600,
         alt: "Logo Comunife y Sabiduría",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Comunife y Sabiduría | Iglesia Cristiana",
     description: "Tu lugar de pertenencia, una fe que transforma. Entidad religiosa sin ánimo de lucro en Bogotá.",
-    images: ["https://comunifeysabiduria.com/image/Logo.png"],
+    images: ["https://comunifeysabiduria.com/image/LogoCCFS.jpeg"],
   },
 };
 
