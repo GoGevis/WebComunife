@@ -16,6 +16,7 @@ const caveat = Caveat({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://comunifeysabiduria.com"),
   title: "Comunife y Sabiduría | Iglesia Cristiana",
   description: "Nuestra visión es traer y dar a conocer la gloria y la presencia de Dios a toda persona. Entidad religiosa sin ánimo de lucro en Bogotá.",
   openGraph: {
@@ -26,8 +27,10 @@ export const metadata: Metadata = {
     images: [
       {
         url: "https://comunifeysabiduria.com/image/LogoCCFS.jpeg",
-        width: 800,
-        height: 600,
+        secureUrl: "https://comunifeysabiduria.com/image/LogoCCFS.jpeg",
+        width: 1024,
+        height: 1024,
+        type: "image/jpeg",
         alt: "Logo Comunife y Sabiduría",
       },
     ],

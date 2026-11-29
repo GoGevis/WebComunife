@@ -192,7 +192,7 @@ export default function NuevaWebComunife() {
       <header className="fixed top-12 inset-x-0 z-40 flex justify-center px-4">
         <nav className="flex items-center justify-between w-full max-w-6xl px-5 py-3 rounded-full bg-white/90 backdrop-blur-xl border border-slate-200/80 shadow-lg shadow-slate-200/50 transition-all">
           <Link href="/" className="flex items-center gap-3">
-            <img src="/image/LogoCCFS.jpeg" alt="Comunife Logo" className="h-9 w-auto object-contain" />
+            <img src="/image/LogoCCFS.jpeg" alt="Comunife Logo" className="h-14 w-auto object-contain rounded-lg" />
             <div className="flex flex-col">
               <span className="font-bold text-sm sm:text-base tracking-tight text-slate-900 flex items-center gap-1">
                 Comunife <span className="text-blue-600 font-normal">y Sabiduría</span>
@@ -242,7 +242,7 @@ export default function NuevaWebComunife() {
         <div className="fixed inset-0 z-50 bg-white/98 backdrop-blur-2xl flex flex-col justify-between p-8">
           <div className="flex items-center justify-between border-b border-slate-100 pb-4">
             <div className="flex items-center gap-3">
-              <img src="/image/LogoCCFS.jpeg" alt="Logo" className="h-8 w-auto" />
+              <img src="/image/LogoCCFS.jpeg" alt="Logo" className="h-12 w-auto rounded-lg" />
               <span className="font-bold text-slate-900 text-base">Comunife y Sabiduría</span>
             </div>
             <button onClick={() => setMobileMenuOpen(false)} className="p-2 text-slate-500 hover:text-slate-900">
@@ -809,7 +809,7 @@ export default function NuevaWebComunife() {
       <footer className="py-12 px-6 border-t border-slate-200 bg-slate-50 text-slate-600 text-xs">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="flex items-center gap-3">
-            <img src="/image/LogoCCFS.jpeg" alt="Logo Comunife" className="h-8 w-auto" />
+            <img src="/image/LogoCCFS.jpeg" alt="Logo Comunife" className="h-12 w-auto rounded-lg" />
             <div>
               <p className="font-semibold text-slate-900 text-sm">
                 Iglesia Comunidad Cristiana de Fe y Sabiduría &quot;I.C.F.S.&quot;
