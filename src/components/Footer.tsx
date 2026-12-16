@@ -17,12 +17,13 @@ export default function Footer() {
                 fontSize: '0.92rem',
               }}
             >
-              <Link href="/nosotros">Nosotros</Link>
+              <Link href="/nosotros">Sobre Nosotros</Link>
               <Link href="/planifica-visita">Planifica tu Visita</Link>
               <Link href="/eres-nuevo">¿Eres Nuevo?</Link>
               <Link href="/muro-oracion">Muro de Oración</Link>
               <Link href="/contacto">Contacto</Link>
-              <Link href="/aviso-legal">Aviso Legal y Privacidad</Link>
+              <Link href="/privacidad">Política de Privacidad</Link>
+              <Link href="/aviso-legal">Aviso Legal y Términos</Link>
               <a href="/llms.txt">llms.txt</a>
             </nav>
             <p style={{ fontSize: '0.9em', lineHeight: 1.5, color: 'var(--gray-400)' }}>
