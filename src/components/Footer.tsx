@@ -17,6 +17,7 @@ export default function Footer() {
                 fontSize: '0.92rem',
               }}
             >
+              <Link href="/about">About</Link>
               <Link href="/nosotros">Sobre Nosotros</Link>
               <Link href="/planifica-visita">Planifica tu Visita</Link>
               <Link href="/eres-nuevo">¿Eres Nuevo?</Link>
