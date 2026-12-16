@@ -1,0 +1,26 @@
+# Comunife y Sabiduría | Iglesia Cristiana
+
+> Iglesia Comunidad Cristiana de Fe y Sabiduría ("I.C.F.S."), entidad religiosa sin ánimo de lucro en Bogotá, Colombia (Resolución 1024 del 26 de mayo de 1998, Ministerio del Interior). Nuestra visión es traer y dar a conocer la gloria y la presencia de Dios a toda persona.
+
+## Información general
+- **Dirección**: Calle 63 # 28-48 (frente al Parque El Campín), Bogotá, Colombia
+- **Teléfono / WhatsApp**: +57 317 895 4011
+- **Correo electrónico**: iglesiacomunidadcristianafs@gmail.com
+- **Horarios de reunión**:
+  - Domingos: 10:00 a.m. – 12:00 m. (Presencial y online)
+  - Miércoles: 7:00 p.m. (Reunión entre semana / Zoom)
+- **Sitio web**: https://comunifeysabiduria.com
+
+## Páginas principales
+- [Inicio](https://comunifeysabiduria.com/): Página principal, visión, reuniones, prédicas, donaciones y contacto.
+- [Sobre Nosotros](https://comunifeysabiduria.com/nosotros): Historia, visión, misión, valores y liderazgo de la iglesia.
+- [Planifica tu Visita](https://comunifeysabiduria.com/planifica-visita): Guía para visitantes de primera vez, parqueaderos, café y ministerio infantil.
+- [¿Eres Nuevo?](https://comunifeysabiduria.com/eres-nuevo): Formulario de bienvenida y conexión pastoral.
+- [Muro de Oración 3D](https://comunifeysabiduria.com/muro-oracion): Espacio interactivo para compartir y apoyar peticiones de oración.
+- [Contacto](https://comunifeysabiduria.com/contacto): Formulario de contacto, ubicación exacta, horarios y canales directos.
+- [Aviso Legal y Privacidad](https://comunifeysabiduria.com/aviso-legal): Información legal de la entidad religiosa y política de tratamiento de datos personales.
+
+## Recursos para agentes
+- [MCP Server Card](https://comunifeysabiduria.com/.well-known/mcp/server-card.json): Descriptor MCP (SEP-1649).
+- [Sitemap XML](https://comunifeysabiduria.com/sitemap.xml): Mapa completo de URLs del sitio.
+

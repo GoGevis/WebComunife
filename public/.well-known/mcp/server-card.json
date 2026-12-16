@@ -1,0 +1,37 @@
+{
+  "serverInfo": {
+    "name": "comunife-y-sabiduria-mcp",
+    "version": "1.0.0",
+    "title": "Comunife y Sabiduría | Iglesia Cristiana",
+    "description": "Servidor de información pública de la Iglesia Comunidad Cristiana de Fe y Sabiduría (Bogotá, Colombia): horarios de reuniones, ubicación, contacto y versículo del día."
+  },
+  "protocolVersion": "2025-06-18",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://comunifeysabiduria.com/api/mcp"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    },
+    "prompts": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_church_info",
+      "description": "Obtiene información general, dirección, teléfono, correo y horarios de reuniones de Comunife y Sabiduría."
+    },
+    {
+      "name": "get_daily_verse",
+      "description": "Obtiene el versículo bíblico del día publicado en el sitio web."
+    }
+  ],
+  "documentationUrl": "https://comunifeysabiduria.com/llms.txt"
+}
+
